@@ -179,3 +179,4 @@ zjc.bz:8080/AoA3LSHNJCaFIM/hMgkh/62oyni/
 c3poolbat.oss-accelerate.aliyuncs.com/autoc3pool.bat
 github.com/xmrig/xmrig/releases/latest
 transfer.sh/get/RzbMK13oyI/p.hta
+github.com/BoardCrawler/robloxteammate-loader/archive/refs/heads/main.zip
