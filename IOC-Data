@@ -1,267 +1,766 @@
-204.194.54.240 // CONFIRMED 90%, first seen 2026-12-03, Unit 42
-206.123.152.217 // CONFIRMED 90%, first seen 2026-12-03, Unit 42
-194.26.192.191 // CONFIRMED 90%, first seen 2026-12-03, ESET WeLiveSecurity
-196.251.107.130 // CONFIRMED 90%, first seen 2026-12-03, ESET WeLiveSecurity
-62.60.226.159 // CONFIRMED 90%, first seen 2026-12-03, ESET WeLiveSecurity
-8.210.69.51 // LIKELY 70%, first seen 2026-11-30, Microsoft Security Blog
-103.228.131.193 // LIKELY 60%, first seen 2026-12-03, Huntress
-103.230.108.85 // LIKELY 60%, first seen 2026-12-03, Huntress
-65.20.71.131 // LIKELY 60%, first seen 2026-11-23, BleepingComputer
-66.245.219.252 // LIKELY 60%, first seen 2026-11-23, BleepingComputer
-155.138.240.251 // LIKELY 50%, first seen 2026-12-03, Huntress
-179.60.149.28 // LIKELY 50%, first seen 2026-12-03, Huntress
-66.42.116.130 // LIKELY 50%, first seen 2026-12-03, Huntress
-216.40.34.41 // LIKELY 50%, first seen 2026-12-03, Huntress
-88.119.175.55 // LIKELY 50%, first seen 2026-12-03, Huntress
-185.112.83.116 // LIKELY 50%, first seen 2026-12-03, Huntress
-104.194.10.21 // LIKELY 50%, first seen 2026-12-03, Huntress
-116.203.201.159 // LIKELY 50%, first seen 2026-12-03, Huntress
-203.184.132.186 // LIKELY 50%, first seen 2026-12-03, Huntress
-37.221.115.68 // LIKELY 50%, first seen 2026-12-03, Huntress
-45.144.30.18 // LIKELY 50%, first seen 2026-12-03, Huntress
-45.147.229.242 // LIKELY 50%, first seen 2026-12-03, Huntress
-84.17.46.174 // LIKELY 50%, first seen 2026-12-03, Huntress
-161.35.239.148 // LIKELY 50%, first seen 2026-12-03, Huntress
-162.253.124.162 // LIKELY 50%, first seen 2026-12-03, Huntress
-18.223.199.234 // LIKELY 50%, first seen 2026-12-03, Huntress
-35.226.94.113 // LIKELY 50%, first seen 2026-12-03, Huntress
-107.179.126.94 // LIKELY 50%, first seen 2026-12-03, Huntress
-114.80.253.90 // LIKELY 50%, first seen 2026-12-03, Huntress
-117.21.191.79 // LIKELY 50%, first seen 2026-12-03, Huntress
-118.192.151.7 // LIKELY 50%, first seen 2026-12-03, Huntress
-118.193.231.203 // LIKELY 50%, first seen 2026-12-03, Huntress
-118.254.32.82 // LIKELY 50%, first seen 2026-12-03, Huntress
-123.249.27.61 // LIKELY 50%, first seen 2026-12-03, Huntress
-123.249.27.92 // LIKELY 50%, first seen 2026-12-03, Huntress
-123.249.79.241 // LIKELY 50%, first seen 2026-12-03, Huntress
-14.152.95.39 // LIKELY 50%, first seen 2026-12-03, Huntress
-157.52.163.121 // LIKELY 50%, first seen 2026-12-03, Huntress
-162.109.168.17 // LIKELY 50%, first seen 2026-12-03, Huntress
-173.254.203.28 // LIKELY 50%, first seen 2026-12-03, Huntress
-175.19.209.140 // LIKELY 50%, first seen 2026-12-03, Huntress
-180.97.215.155 // LIKELY 50%, first seen 2026-12-03, Huntress
-180.97.215.61 // LIKELY 50%, first seen 2026-12-03, Huntress
-180.97.239.21 // LIKELY 50%, first seen 2026-12-03, Huntress
-180.97.239.22 // LIKELY 50%, first seen 2026-12-03, Huntress
-183.47.48.214 // LIKELY 50%, first seen 2026-12-03, Huntress
-190.216.240.209 // LIKELY 50%, first seen 2026-12-03, Huntress
-198.55.114.203 // LIKELY 50%, first seen 2026-12-03, Huntress
-219.223.8.218 // LIKELY 50%, first seen 2026-12-03, Huntress
-220.189.255.9 // LIKELY 50%, first seen 2026-12-03, Huntress
-221.194.44.221 // LIKELY 50%, first seen 2026-12-03, Huntress
-222.173.103.229 // LIKELY 50%, first seen 2026-12-03, Huntress
-222.186.10.245 // LIKELY 50%, first seen 2026-12-03, Huntress
-222.186.190.123 // LIKELY 50%, first seen 2026-12-03, Huntress
-23.238.133.194 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.135.126 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.135.223 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.142.141 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.142.187 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.142.195 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.142.49 // LIKELY 50%, first seen 2026-12-03, Huntress
-49.4.143.176 // LIKELY 50%, first seen 2026-12-03, Huntress
-58.221.72.196 // LIKELY 50%, first seen 2026-12-03, Huntress
-58.253.66.22 // LIKELY 50%, first seen 2026-12-03, Huntress
-59.33.252.251 // LIKELY 50%, first seen 2026-12-03, Huntress
-59.63.189.106 // LIKELY 50%, first seen 2026-12-03, Huntress
-96.62.218.59 // LIKELY 50%, first seen 2026-12-03, Infosecurity Magazine
-103.122.245.194 // LIKELY 50%, first seen 2026-12-03, Check Point Research
-104.168.112.237 // LIKELY 50%, first seen 2026-12-03, Check Point Research
-150.242.254.199 // LIKELY 50%, first seen 2026-12-03, Unit 42
-162.120.17.69 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-198.44.123.66 // LIKELY 50%, first seen 2026-12-03, Check Point Research
-2.26.80.51 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-204.44.66.81 // LIKELY 50%, first seen 2026-12-03, Check Point Research
-38.253.224.12 // LIKELY 50%, first seen 2026-12-03, Unit 42
-47.238.130.37 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-47.238.204.139 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-47.238.75.255 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-47.239.64.37 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-78.47.123.137 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-8.210.20.147 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-8.210.203.136 // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-104.21.64.137 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-109.176.250.101 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-130.94.101.82 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-140.99.164.199 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-142.251.183.138 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-149.104.87.228 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-149.104.90.203 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-173.194.193.138 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-173.194.194.94 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-173.194.206.106 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-176.111.174.140 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-176.124.199.207 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-178.156.177.192 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-188.114.96.1 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.101.131.250 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.224.87 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.225.241 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.78.172 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.78.28 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.79.133 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.79.179 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-191.96.79.41 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-192.178.209.95 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-193.156.1.16 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-193.93.119.42 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-195.160.221.203 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-200.9.155.153 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-216.238.105.53 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-216.238.110.120 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-216.238.121.164 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-216.238.92.2 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-23.137.249.65 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-37.205.14.171 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.54.57.17 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.197.55 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.209.106 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.224.235 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.224.51 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.241.127 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.241.193 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-38.60.241.65 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-51.15.204.214 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-51.255.223.60 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-62.210.85.80 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-64.188.91.237 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-65.21.57.122 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-74.125.132.95 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-74.125.202.103 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-77.111.101.40 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-78.135.93.123 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-78.27.153.163 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-79.133.57.141 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-91.148.134.115 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-94.154.35.25 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-95.217.35.92 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-95.85.238.4 // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-23.224.79.106 // LIKELY 50%, first seen 2026-11-22, BleepingComputer
-18.130.47.116 // LIKELY 50%, first seen 2026-11-23, SecurityWeek
-66.179.31.32 // LIKELY 50%, first seen 2026-11-23, SecurityWeek
-170.39.226.219 // LIKELY 50%, first seen 2026-11-23, BleepingComputer
-142.4.107.34 // LIKELY 50%, first seen 2026-11-21, BleepingComputer
-142.4.98.145 // LIKELY 50%, first seen 2026-11-21, BleepingComputer
-157.20.241.16 // LIKELY 50%, first seen 2026-11-13, BleepingComputer
-154.44.31.4 // LIKELY 50%, first seen 2026-11-12, Help Net Security
-82.29.129.54 // LIKELY 50%, first seen 2026-11-12, Help Net Security
-155.94.150.39 // LIKELY 50%, first seen 2026-11-12, BleepingComputer
-185.99.255.28 // LIKELY 50%, first seen 2026-11-12, BleepingComputer
-mail.c1a2.top // LIKELY 70%, first seen 2026-11-30, Microsoft Security Blog
-moments-notice.com // LIKELY 70%, first seen 2026-11-16, Microsoft Security Blog
-newbooker.com // LIKELY 70%, first seen 2026-11-16, Microsoft Security Blog
-planetmaison.com // LIKELY 70%, first seen 2026-11-16, Microsoft Security Blog
-outagefixed.sbs // LIKELY 65%, first seen 2026-12-03, Microsoft Security Blog
-outagerestored.sbs // LIKELY 65%, first seen 2026-12-03, Microsoft Security Blog
-your-c2.com // LIKELY 65%, first seen 2026-12-03, Unit 42
-arx5ty.onl // LIKELY 65%, first seen 2026-11-27, BleepingComputer
-accenture.international-interviews.com // LIKELY 65%, first seen 2026-11-27, BleepingComputer
-google.webinar-cloud.com // LIKELY 65%, first seen 2026-11-27, BleepingComputer
-nvidia.feedback-study.com // LIKELY 65%, first seen 2026-11-27, BleepingComputer
-akamaitechcloudservices.com // LIKELY 60%, first seen 2026-12-03, Huntress
-azuredeploystore.com // LIKELY 60%, first seen 2026-12-03, Huntress
-azureonlinestorage.com // LIKELY 60%, first seen 2026-12-03, Huntress
-e4a24fb0e.com // LIKELY 60%, first seen 2026-12-03, Huntress
-f78efaf43b.com // LIKELY 60%, first seen 2026-12-03, Huntress
-monsuperentrepreneur.com // LIKELY 60%, first seen 2026-12-03, Huntress
-beastmodser.club // LIKELY 60%, first seen 2026-12-03, Huntress
-frebough.com // LIKELY 60%, first seen 2026-12-03, Huntress
-hodbeast.com // LIKELY 60%, first seen 2026-12-03, Huntress
-retmodul.com // LIKELY 60%, first seen 2026-12-03, Huntress
-xiqiao2.f3322.org // LIKELY 60%, first seen 2026-12-03, Huntress
-c1a2.top // LIKELY 60%, first seen 2026-12-03, Microsoft Security Blog
-em.newbooker.com // LIKELY 60%, first seen 2026-12-03, Microsoft Security Blog
-em4493.moments-notice.com // LIKELY 60%, first seen 2026-12-03, Microsoft Security Blog
-fonts.chrorne.com // LIKELY 60%, first seen 2026-12-03, Unit 42
-fonts.tarotfree101.top // LIKELY 60%, first seen 2026-12-03, Unit 42
-internet-money.xyz // LIKELY 60%, first seen 2026-12-03, Microsoft Security Blog
-microsoft-flash.com // LIKELY 60%, first seen 2026-12-03, Unit 42
-arbsniper.com // LIKELY 60%, first seen 2026-12-03, ESET WeLiveSecurity
-egyptanimals.com // LIKELY 60%, first seen 2026-12-03, ESET WeLiveSecurity
-mi.overlapsnowbound.com // LIKELY 60%, first seen 2026-12-03, ESET WeLiveSecurity
-glcloudservice.com // LIKELY 50%, first seen 2026-12-03, Huntress
-msedgepackageinfo.com // LIKELY 50%, first seen 2026-12-03, Huntress
-msedgeupdate.net // LIKELY 50%, first seen 2026-12-03, Huntress
-msstorageazure.com // LIKELY 50%, first seen 2026-12-03, Huntress
-msstorageboxes.com // LIKELY 50%, first seen 2026-12-03, Huntress
-officeaddons.com // LIKELY 50%, first seen 2026-12-03, Huntress
-officestoragebox.com // LIKELY 50%, first seen 2026-12-03, Huntress
-pbxcloudeservices.com // LIKELY 50%, first seen 2026-12-03, Huntress
-pbxphonenetwork.com // LIKELY 50%, first seen 2026-12-03, Huntress
-pbxsources.com // LIKELY 50%, first seen 2026-12-03, Huntress
-sourceslabs.com // LIKELY 50%, first seen 2026-12-03, Huntress
-visualstudiofactory.com // LIKELY 50%, first seen 2026-12-03, Huntress
-zacharryblogs.com // LIKELY 50%, first seen 2026-12-03, Huntress
-autodiscover.hofduncan.org // LIKELY 50%, first seen 2026-12-03, Huntress
-mail.stannparish.org // LIKELY 50%, first seen 2026-12-03, Huntress
-organitations.com // LIKELY 50%, first seen 2026-12-03, Huntress
-blogger-bukuharian.art // LIKELY 50%, first seen 2026-12-03, Huntress
-tangocation.com // LIKELY 50%, first seen 2026-12-03, Huntress
-tauhutxiga.com // LIKELY 50%, first seen 2026-12-03, Huntress
-www.xmlformats.com // LIKELY 50%, first seen 2026-12-03, Huntress
-worldinfocontact.club // LIKELY 50%, first seen 2026-12-03, Huntress
-wshell.run // LIKELY 50%, first seen 2026-12-03, Huntress
-babybot.125mb.com // LIKELY 50%, first seen 2026-12-03, Huntress
-dodefoh.com // LIKELY 50%, first seen 2026-12-03, Huntress
-hidusi.com // LIKELY 50%, first seen 2026-12-03, Huntress
-joxinu.com // LIKELY 50%, first seen 2026-12-03, Huntress
-mysiteweb.eu5.org // LIKELY 50%, first seen 2026-12-03, Huntress
-mysiteweb.freezoy.com // LIKELY 50%, first seen 2026-12-03, Huntress
-newsonline.125mb.com // LIKELY 50%, first seen 2026-12-03, Huntress
-pawevi.com // LIKELY 50%, first seen 2026-12-03, Huntress
-registered.co.nf // LIKELY 50%, first seen 2026-12-03, Huntress
-zoneh.me.pn // LIKELY 50%, first seen 2026-12-03, Huntress
-aplebzu47wgazapdqks6vrcv6zcnjppkbxbr6wketf56nf6aq2nmyoyd.onion // LIKELY 50%, first seen 2026-12-03, Huntress
-gjghvga7ffgb.xyz // LIKELY 50%, first seen 2026-12-03, Huntress
-huugbbvuay4.cn // LIKELY 50%, first seen 2026-12-03, Huntress
-windowsupdatecdn.cn // LIKELY 50%, first seen 2026-12-03, Huntress
-d7d61b3bf14c.ngrok.io // LIKELY 50%, first seen 2026-12-03, Huntress
-jqueryupdatejs.com // LIKELY 50%, first seen 2026-12-03, Huntress
-sauvegarde.1x.biz // LIKELY 50%, first seen 2026-12-03, Huntress
-users2.jabry.com // LIKELY 50%, first seen 2026-12-03, Huntress
-johic.usa.cc // LIKELY 50%, first seen 2026-12-03, Huntress
-cloudfronts.top // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-evil.com // LIKELY 50%, first seen 2026-12-03, Unit 42
-manybot.io // LIKELY 50%, first seen 2026-12-03, Unit 42
-robot.avbliud.com // LIKELY 50%, first seen 2026-12-03, Unit 42
-url.newbooker.com // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-url7489.newbooker.com // LIKELY 50%, first seen 2026-12-03, Microsoft Security Blog
-wps-cn.com // LIKELY 50%, first seen 2026-12-03, Unit 42
-uztickets.com // LIKELY 50%, first seen 2026-12-03, ESET WeLiveSecurity
-uu01webzoom.us // LIKELY 50%, first seen 2026-11-13, Help Net Security
-cdn007-digitaldownloads.com // LIKELY 50%, first seen 2026-11-12, BleepingComputer
-ns.mo7sen.dev // LIKELY 50%, first seen 2026-11-12, BleepingComputer
-sc.payproofkit.com // LIKELY 50%, first seen 2026-11-12, BleepingComputer
-shinywire.com // LIKELY 50%, first seen 2026-11-12, Krebs on Security
-https://outagerestored.sbs/topics_pxyk/themelist0.html // LIKELY 65%, first seen 2026-12-03, Microsoft Security Blog
-https://github.com/IconStorages/images // LIKELY 50%, first seen 2026-12-03, Huntress
-https://msedgepackageinfo.com/microsoft-edge // LIKELY 50%, first seen 2026-12-03, Huntress
-https://msedgeupdate.net/Windows // LIKELY 50%, first seen 2026-12-03, Huntress
-https://msstorageazure.com/window // LIKELY 50%, first seen 2026-12-03, Huntress
-https://msstorageboxes.com/office // LIKELY 50%, first seen 2026-12-03, Huntress
-https://officeaddons.com/technologies // LIKELY 50%, first seen 2026-12-03, Huntress
-https://officestoragebox.com/api/session // LIKELY 50%, first seen 2026-12-03, Huntress
-https://pbxcloudeservices.com/phonesystem // LIKELY 50%, first seen 2026-12-03, Huntress
-https://pbxphonenetwork.com/voip // LIKELY 50%, first seen 2026-12-03, Huntress
-https://pbxsources.com/exchange // LIKELY 50%, first seen 2026-12-03, Huntress
-https://raw.githubusercontent.com/IconStorages/images/main/icon%d.ico // LIKELY 50%, first seen 2026-12-03, Huntress
-https://sourceslabs.com/downloads // LIKELY 50%, first seen 2026-12-03, Huntress
-https://visualstudiofactory.com/workload // LIKELY 50%, first seen 2026-12-03, Huntress
-https://www.3cx.com/blog/event-trainings/ // LIKELY 50%, first seen 2026-12-03, Huntress
-https://www.3cx.com/blog/event-trainings/https://akamaitechcloudservices.com/v2/storage // LIKELY 50%, first seen 2026-12-03, Huntress
-https://zacharryblogs.com/feed // LIKELY 50%, first seen 2026-12-03, Huntress
-https://cdn.discordapp.com/attachments/1004902785772441697/1004915801771495495/ppp // LIKELY 50%, first seen 2026-12-03, Huntress
-https://cdn.discordapp.com/attachments/1013559875034415135/1014369421629857882/sdwwcKkjnwsdw.mkv // LIKELY 50%, first seen 2026-12-03, Huntress
-https://www.xmlformats.com/office/word/2022/wordprocessingDrawing/RDF842l.html // LIKELY 50%, first seen 2026-12-03, Huntress
-http://sauvegarde.1x.biz/booter.dat // LIKELY 50%, first seen 2026-12-03, Huntress
-http://users2.Jabry.com/mysiteweb2/bump.jpg // LIKELY 50%, first seen 2026-12-03, Huntress
-http://bit.ly/2kTzFCQ // LIKELY 50%, first seen 2026-12-03, Huntress
-http://liveupdate01.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER365.zip // LIKELY 50%, first seen 2026-12-03, Huntress
-https://dl.dropboxusercontent.com/s/namkbc37wtx2mdq/reg_load_subsequent.ps1 // LIKELY 50%, first seen 2026-12-03, Huntress
-https://johic.usa.cc/VICTIMCOMPANY // LIKELY 50%, first seen 2026-12-03, Huntress
-https://johic.usa.cc/VICTIMCOMPANY/Office/Share/share // LIKELY 50%, first seen 2026-12-03, Huntress
-https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER359.zip // LIKELY 50%, first seen 2026-12-03, Huntress
-https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER360.zip // LIKELY 50%, first seen 2026-12-03, Huntress
-https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER362.zip // LIKELY 50%, first seen 2026-12-03, Huntress
-https://openrouter.ai/api/v1/chat/completions // LIKELY 50%, first seen 2026-12-03, Cisco Talos
-https://webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb // LIKELY 50%, first seen 2026-11-19, The Hacker News
+204.194.54.240
+206.123.152.217
+194.26.192.191
+196.251.107.130
+62.60.226.159
+8.210.69.51
+103.228.131.193
+103.230.108.85
+65.20.71.131
+66.245.219.252
+155.138.240.251
+179.60.149.28
+66.42.116.130
+216.40.34.41
+88.119.175.55
+185.112.83.116
+104.194.10.21
+116.203.201.159
+203.184.132.186
+37.221.115.68
+45.144.30.18
+45.147.229.242
+84.17.46.174
+161.35.239.148
+162.253.124.162
+18.223.199.234
+35.226.94.113
+107.179.126.94
+114.80.253.90
+117.21.191.79
+118.192.151.7
+118.193.231.203
+118.254.32.82
+123.249.27.61
+123.249.27.92
+123.249.79.241
+14.152.95.39
+157.52.163.121
+162.109.168.17
+173.254.203.28
+175.19.209.140
+180.97.215.155
+180.97.215.61
+180.97.239.21
+180.97.239.22
+183.47.48.214
+190.216.240.209
+198.55.114.203
+219.223.8.218
+220.189.255.9
+221.194.44.221
+222.173.103.229
+222.186.10.245
+222.186.190.123
+23.238.133.194
+49.4.135.126
+49.4.135.223
+49.4.142.141
+49.4.142.187
+49.4.142.195
+49.4.142.49
+49.4.143.176
+58.221.72.196
+58.253.66.22
+59.33.252.251
+59.63.189.106
+96.62.218.59
+103.122.245.194
+104.168.112.237
+150.242.254.199
+162.120.17.69
+198.44.123.66
+2.26.80.51
+204.44.66.81
+38.253.224.12
+47.238.130.37
+47.238.204.139
+47.238.75.255
+47.239.64.37
+78.47.123.137
+8.210.20.147
+8.210.203.136
+104.21.64.137
+109.176.250.101
+130.94.101.82
+140.99.164.199
+142.251.183.138
+149.104.87.228
+149.104.90.203
+173.194.193.138
+173.194.194.94
+173.194.206.106
+176.111.174.140
+176.124.199.207
+178.156.177.192
+188.114.96.1
+191.101.131.250
+191.96.224.87
+191.96.225.241
+191.96.78.172
+191.96.78.28
+191.96.79.133
+191.96.79.179
+191.96.79.41
+192.178.209.95
+193.156.1.16
+193.93.119.42
+195.160.221.203
+200.9.155.153
+216.238.105.53
+216.238.110.120
+216.238.121.164
+216.238.92.2
+23.137.249.65
+37.205.14.171
+38.54.57.17
+38.60.197.55
+38.60.209.106
+38.60.224.235
+38.60.224.51
+38.60.241.127
+38.60.241.193
+38.60.241.65
+51.15.204.214
+51.255.223.60
+62.210.85.80
+64.188.91.237
+65.21.57.122
+74.125.132.95
+74.125.202.103
+77.111.101.40
+78.135.93.123
+78.27.153.163
+79.133.57.141
+91.148.134.115
+94.154.35.25
+95.217.35.92
+95.85.238.4
+23.224.79.106
+18.130.47.116
+66.179.31.32
+170.39.226.219
+142.4.107.34
+142.4.98.145
+157.20.241.16
+154.44.31.4
+82.29.129.54
+155.94.150.39
+185.99.255.28
+103.231.15.135
+103.231.15.219
+103.231.15.248
+103.246.244.13
+103.246.244.20
+123.254.105.38
+123.254.106.148
+209.99.186.187
+209.99.188.28
+43.240.12.34
+43.240.12.35
+45.125.15.100
+45.125.15.104
+45.125.15.111
+45.125.15.114
+45.125.15.115
+45.125.35.225
+45.125.35.226
+45.125.35.227
+45.125.35.229
+45.125.35.230
+45.125.35.231
+45.125.35.232
+45.125.35.233
+45.125.35.234
+45.125.35.235
+45.125.35.236
+91.92.40.118
+62.60.226.185
+209.99.184.223
+193.26.115.0
+124.198.132.33
+167.148.201.104
+167.148.201.106
+192.159.99.172
+193.26.115.16
+193.26.115.199
+193.26.115.21
+193.26.115.210
+193.26.115.221
+193.26.115.72
+45.83.31.44
+192.253.248.181
+217.60.195.167
+86.54.25.213
+87.120.104.88
+80.94.95.37
+45.153.34.132
+84.54.33.192
+157.20.182.49
+193.143.1.155
+193.143.1.160
+94.74.164.136
+181.214.147.42
+196.251.85.31
+2.58.56.16
+193.46.255.73
+185.56.83.82
+91.92.240.71
+41.216.188.11
+147.45.197.92
+94.228.161.88
+146.70.36.132
+2.57.149.230
+2.57.149.233
+12.85.0.0
+193.32.204.199
+51.89.228.250
+51.89.231.85
+104.21.37.164
+104.21.39.112
+104.21.44.82
+104.21.7.138
+104.21.87.146
+104.21.89.96
+104.21.95.64
+115.201.178.68
+116.181.62.50
+118.145.196.225
+124.163.212.119
+128.200.178.68
+129.202.178.68
+13.189.202.64
+135.136.21.120
+135.201.178.68
+139.162.62.29
+145.249.115.184
+154.223.24.158
+154.223.54.159
+154.223.58.142
+154.223.58.64
+154.223.75.206
+154.73.34.8
+162.201.178.68
+169.58.138.154
+170.33.128.5
+172.67.135.248
+172.67.143.103
+172.67.144.222
+172.67.157.196
+172.67.197.227
+172.67.210.148
+181.202.178.68
+185.125.180.70
+186.2.163.185
+186.2.175.183
+190.115.31.69
+20.14.234.56
+202.181.25.71
+202.181.25.73
+207.38.82.134
+212.227.67.33
+212.53.40.43
+216.93.246.18
+217.0.0.249
+222.223.152.97
+23.226.136.36
+38.60.142.56
+45.158.180.250
+47.238.240.219
+47.238.64.56
+47.239.4.179
+47.239.93.49
+47.76.92.73
+47.83.122.51
+47.86.14.22
+47.88.21.252
+48.178.169.192
+5.39.72.109
+64.131.63.217
+66.51.128.1
+72.167.48.63
+74.125.250.129
+76.180.62.50
+77.72.169.210
+77.72.169.211
+77.72.169.212
+77.72.169.213
+78.17.70.38
+81.17.100.107
+81.187.30.115
+82.113.193.63
+82.153.135.80
+83.211.9.232
+85.17.88.164
+85.182.62.50
+85.93.219.114
+98.142.252.140
+154.201.79.246
+161.8.161.140
+205.214.59.31
+23.248.226.250
+23.248.226.251
+23.248.226.252
+23.248.226.253
+23.248.226.254
+45.158.196.184
+45.158.196.23
+62.106.66.148
+104.194.159.150
+107.175.172.40
+107.189.26.194
+146.19.24.131
+158.247.193.100
+162.141.111.227
+185.82.126.91
+193.29.57.37
+213.145.86.42
+45.86.162.228
+46.30.191.126
+46.30.191.60
+47.76.236.58
+5.253.59.222
+58.247.193.100
+64.95.13.238
+94.140.114.192
+mail.c1a2.top
+moments-notice.com
+newbooker.com
+planetmaison.com
+outagefixed.sbs
+outagerestored.sbs
+your-c2.com
+arx5ty.onl
+accenture.international-interviews.com
+google.webinar-cloud.com
+nvidia.feedback-study.com
+akamaitechcloudservices.com
+azuredeploystore.com
+azureonlinestorage.com
+e4a24fb0e.com
+f78efaf43b.com
+monsuperentrepreneur.com
+beastmodser.club
+frebough.com
+hodbeast.com
+retmodul.com
+xiqiao2.f3322.org
+c1a2.top
+em.newbooker.com
+em4493.moments-notice.com
+fonts.chrorne.com
+fonts.tarotfree101.top
+internet-money.xyz
+microsoft-flash.com
+arbsniper.com
+egyptanimals.com
+mi.overlapsnowbound.com
+glcloudservice.com
+msedgepackageinfo.com
+msedgeupdate.net
+msstorageazure.com
+msstorageboxes.com
+officeaddons.com
+officestoragebox.com
+pbxcloudeservices.com
+pbxphonenetwork.com
+pbxsources.com
+sourceslabs.com
+visualstudiofactory.com
+zacharryblogs.com
+autodiscover.hofduncan.org
+mail.stannparish.org
+organitations.com
+blogger-bukuharian.art
+tangocation.com
+tauhutxiga.com
+www.xmlformats.com
+worldinfocontact.club
+wshell.run
+babybot.125mb.com
+dodefoh.com
+hidusi.com
+joxinu.com
+mysiteweb.eu5.org
+mysiteweb.freezoy.com
+newsonline.125mb.com
+pawevi.com
+registered.co.nf
+zoneh.me.pn
+aplebzu47wgazapdqks6vrcv6zcnjppkbxbr6wketf56nf6aq2nmyoyd.onion
+gjghvga7ffgb.xyz
+huugbbvuay4.cn
+windowsupdatecdn.cn
+d7d61b3bf14c.ngrok.io
+jqueryupdatejs.com
+sauvegarde.1x.biz
+users2.jabry.com
+johic.usa.cc
+cloudfronts.top
+evil.com
+manybot.io
+robot.avbliud.com
+url.newbooker.com
+url7489.newbooker.com
+wps-cn.com
+uztickets.com
+uu01webzoom.us
+cdn007-digitaldownloads.com
+ns.mo7sen.dev
+sc.payproofkit.com
+shinywire.com
+chat1.store
+5vobauua3ojpklx.icu
+eil786npto9u5bq.icu
+ios-hack.icu
+q1ls1ho9x7wsxlu.icu
+cctv-update.top
+sonra.eutialyson.com
+3zciedc3enu4muwc5adxciyk6u3juhvhvbv6bfrk2arawlvb7k7ovxad.onion
+gpt-5-6.github.io
+gpt-6-astra.github.io
+about.blsouqs.com
+advertisingeffectively.com
+agingfighter.com
+anvil-wave.com
+afterworld.store
+arch.megadatahost1.lol
+arch2.maxdatahost1.cyou
+apirequestaccess.com
+7.tcp.eu.ngrok.io
+adoube.vu
+advancedplacyncement.vu
+amstardmzsmc.vu
+1foqo.lat
+2fksf.lat
+3pqow.lat
+agenticsora.com
+5ca8758c-02d0-4a72-89c8-d468b66dda41.com
+api.goautolink.com
+aussiecleaningservices.com
+anus-staylard.xyz
+cl.distritovagas.com
+afxwd.ddns.net
+0x1x2x3.top
+ai-scan.digital
+anythinghere.woremix.icu
+artificialupdates.com
+anukitax.com
+0bd0.adrsxpjm0rga0n.de
+administrator.pulseriseglobal.com
+advancedaiinfrastructures.com
+afzarkara.com
+bj2.xyz
+c.mid.al
+1jabber.com
+1vpns.com
+nologs.club
+alphastoned.pro
+cdn.wgroadcdn.workers.dev
+mainsts-01.cn.alphastoned.pro
+adobe.riceaub.com
+0.tcp.eu.ngrok.io
+advanced.ip-scanner.co
+assay.porchlightcommunity.org
+5g7.at
+bashupload.com
+ejk.bz
+fxb.tw
+follow247.xyz
+opus-5-0.github.io
+51quickfox.cn
+51quickfox.com
+api.cloudfareproxy2618.xyz
+api.testylhg24.online
+cdns3.51quickfox.cn
+cdns3.51quickfox.com
+choclatey.org
+community.choclatey.org
+datamons.org
+felixfuturenext.com
+ftp.vietnam852.com
+gexwalltool.com
+gomescareerplans.com
+goodnfortunes.com
+hsreg.youkureg510.xyz
+line.yongli250627linecfg.xyz
+massgravel.net
+netmansrvdns.com
+niceer.net
+pymons.is
+rappellingaart.com
+reg.alibabareg0303.com
+reg.baidureg0621.xyz
+reg.baidureg0627.xyz
+reg.gitshreg611.xyz
+reg.gptreg0706.xyz
+rivingtonclarks.com
+server.vietnam852.com
+site.hfgjjkrewjk.com
+site.jiancai008.com
+site.vietnam852.com
+supertrap.net
+techtalkhelp.com
+up.logupload0628.xyz
+workerstats.net
+www.chestergreenfarming.com
+www.game250522linecfg.xyz
+www.google-apis.net
+www.icloud-cdn.net
+www.rivingtonclarks.com
+www.swordaa.com
+www.techcheck1.com
+www.tt250627linecfg.xyz
+www.wangmeng.xyz
+www.wangmeng66.top
+www.wangmengsb.com
+www.ylhg250627linecfg.xyz
+x-wolverine.servebbs.com
+zc.nationbj.com
+api.telephoneip.net
+api.truesmart.org
+arusupport-region1-webhook.online
+aware-cr1.com
+delay.servehttp.com
+diagnose.hashicorp-terraform.io
+finger.linked4x.com
+hashicorp-terraform.io
+indiatodays.org
+node-f1ey.vercel.app
+officialinfo.org
+router-wdoi.vercel.app
+rpc-gbz5.vercel.app
+skipraid.com
+soyyoo-cwpc5n0e.vercel.app
+stage-fashion365.vercel.app
+supportaru.serveftp.com
+theprints.org
+whyavc-qwmv6stx.vercel.app
+xcai.pro
+cert.hypersnet.com
+contacts.ftabnews.com
+models.litellm.cloud
+ssl.blsouqs.com
+anvillyric1.com
+api.wigetticks.com
+api.wizzleticks.com
+aspen32.com
+awqhnjewqjkl.icu
+ballad82.com
+bashupload.app
+bistro-reserve-now.net
+buynewgymequipment.com
+c.windowsupdate-cdn.com
+cabinrentalsnc.com
+callnrwise.com
+calltan.com
+canvas-coral.com
+carrolc.com
+cartaobb.com
+cartaobrb.com.br
+centralfloridapowerwash.com
+chant-78.com
+checkmarx.zone
+chicagometalscrap.com
+cloudcraftshub.com
+coloradoaffordablelawyer.com
+conenctagent.com
+consensus-protocol-v4.org
+crefisa.online
+cwrtwright.com
+dallasirrigationservices.com
+debank.auction
+denverplumbingandwaterheater.com
+digital-asset-mart.org
+dogtrainersgeorgia.com
+dropras.xyz
+dubaivehiclemart.com
+edge-compliance-node.org
+emberjourney18.com
+eshareflies.im
+fablecube15.com
+fern-76.com
+fern16.com
+flintfeather5.com
+floridakitchencabinet.com
+floridavacationvillarental.com
+forgeboost16.com
+ftabnews.com
+gainesvillewebsitedesign.com
+garagedoorskentucky.com
+garden13.com
+gatravelagency.com
+genomicsforge.com
+georgia.com
+glowworkshop15.com
+harbor-29.com
+harvest-53.com
+havenaspen2.com
+hawaiiwindowtinting.com
+healthcareqai.com
+homeinspectionsdelaware.com
+identity-breach-response.org
+journey71.com
+jozuvisuals.com
+kernel-frame.com
+kitefeather5.com
+kiteshore.com
+lakevine8.com
+languageschoolai.com
+lasvegaslaminateflooring.com
+lasvegasweddingreception.com
+leaflyric4.com
+lens-kite.com
+lifecoachrochester.com
+luxuryswisshomes.com
+lyricopal1.com
+majordubai.com
+maplecirrus.com
+market-insight-global.com
+meadow84.com
+miamipcsupport.com
+moldinspectiondayton.com
+newjerseypetsitter.com
+npm-cache.com
+onyxkite.com
+orbitstitch5.com
+packages.npm.org
+payload.php
+pdrncosmetics.com
+pearl-49.com
+pearlswift16.com
+permits.global-transit-authority.org
+pine-1.com
+plumechisel.com
+powwowski.com
+proviewhomeinspections.com
+py-lib-repository.dev
+quartzleap5.com
+quest-38.com
+quest-raster.com
+quill-67.com
+re2.filesdwnload.top
+re8.dowlfles.online
+realtorsmichigan.com
+renderframe20.com
+robscarpetcleaning.com
+rs2y15sungu.com
+rudder-bloom.com
+rudder93.com
+runners-daily-blog.com
+satin40.com
+satin87.com
+scansec-upd.com
+scope-quest.com
+shoresatin.com
+slate16.com
+slatesatin.com
+stg.lsmartv.com
+stitchstratos.com
+stratos37.com
+stratosnova14.com
+summit-68.com
+summit86.com
+swisshomesforsale.com
+syracusefertilitycenter.com
+thomphon.com
+https://outagerestored.sbs/topics_pxyk/themelist0.html
+https://github.com/IconStorages/images
+https://msedgepackageinfo.com/microsoft-edge
+https://msedgeupdate.net/Windows
+https://msstorageazure.com/window
+https://msstorageboxes.com/office
+https://officeaddons.com/technologies
+https://officestoragebox.com/api/session
+https://pbxcloudeservices.com/phonesystem
+https://pbxphonenetwork.com/voip
+https://pbxsources.com/exchange
+https://sourceslabs.com/downloads
+https://visualstudiofactory.com/workload
+https://www.3cx.com/blog/event-trainings/
+https://akamaitechcloudservices.com/v2/storage
+https://zacharryblogs.com/feed
+https://cdn.discordapp.com/attachments/1004902785772441697/1004915801771495495/ppp
+https://cdn.discordapp.com/attachments/1013559875034415135/1014369421629857882/sdwwcKkjnwsdw.mkv
+https://www.xmlformats.com/office/word/2022/wordprocessingDrawing/RDF842l.html
+http://sauvegarde.1x.biz/booter.dat
+http://users2.jabry.com/mysiteweb2/bump.jpg
+http://bit.ly/2kTzFCQ
+http://liveupdate01.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER365.zip
+https://dl.dropboxusercontent.com/s/namkbc37wtx2mdq/reg_load_subsequent.ps1
+https://johic.usa.cc/VICTIMCOMPANY
+https://johic.usa.cc/VICTIMCOMPANY/Office/Share/share
+https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER359.zip
+https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER360.zip
+https://liveupdate01s.asus.com/pub/ASUS/nb/Apps_for_Win8/LiveUpdate/Liveupdate_Test_VER362.zip
+https://openrouter.ai/api/v1/chat/completions
+https://webhook.site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb
+https://upload.gofile.io/uploadFile
+https://dns.google/resolve?name=$DGA&type=TXT
+http://site.hfgjjkrewjk.com/tj/xmr.php?data=
+http://site.jiancai008.com:88/test/MicrosoftEdgeUpdate.exe
+http://site.jiancai008.com:88/test/WinRing0x64.sys
+http://site.jiancai008.com:88/test/dllhost.exe
+http://site.jiancai008.com:88/test/winlogon.exe
+http://site.vietnam852.com/tj/xmr.php?data=
+http://site.vietnam852.com:88/2026/2018.sql
+http://site.vietnam852.com:88/2026/dwm.exe
+http://site.vietnam852.com:88/2026/go.bat
+http://site.vietnam852.com:88/2026/go.vbs
+http://site.vietnam852.com:88/2026/out.bat
+http://site.vietnam852.com:88/2026/pass.txt
+http://site.vietnam852.com:88/2026/sqlcmd.exe
+http://site.vietnam852.com:88/2026/user.txt
+http://site.vietnam852.com:88/down.exe
+http://site.vietnam852.com:88/ip.php
+http://www.rivingtonclarks.com/beautiQuewonders/banaNa.php
+https://gitee.com/lspxgit/nocode/raw/master/address.txt
+https://gitee.com/lspxgit/yongli/raw/main/helpline.txt
+https://github.com/googleaidog/nocode/blob/master/address.txt
+https://raw.githubusercontent.com/kaerkaerkaerzzz/yongli/main/helpline.txt
+https://reg.gitshreg611.xyz/device/register
+https://techtalkhelp.com/talk.log
+https://up.logupload0628.xyz/app/log/raw/report
+https://zc.nationbj.com/device/register
+https://api.deepseek.com/v1
+https://clients-easy.s3.us-east-005.backblazeb2.com/Automata-20.zip
+https://ipapi.co/json
+https://ipinfo.io/json
+https://pastebin.com/raw/3yptBDhL
+https://raw.githubusercontent.com/bluearuhost/hospitalrun-frontend/refs/heads/main/public/fonts/version1/
+https://stage-fashion365.vercel.app/static/tinymce4.7.5/plugins/fonts/v1104/
+https://stro7121.blob.core.windows.net/dpp1/config.py
+https://supportaru.serveftp.com/statics/cache/v11/
+https://xcai.pro/v1
+http://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js
+http://lasvegaslaminateflooring.com/curl/0e17984a73d0b1c9c7c3916d32c49c8937f2e42d4c72c543c82999463a507abb
+https://api.anthropic.com/v1/api
+https://drive.google.com/uc?id=1TVJir-OlNZrLjm5FyBMk_hDjG9BV1zCy&export=download
+https://github.com/Crestdrasnip/Claude-Zeroclaw
+https://github.com/FinPyromancerLog/xcode-claw
+https://github.com/Gentleatvice/seed-phrase-recover-BTC-ETH
+https://github.com/GoliathSocialBoiler/kalshi-claw-skill
+https://github.com/Heartflabrace/Doubao-Claw
+https://github.com/Open-Agent-Utilities/bot-compliance-middleware
+https://github.com/Open-Agent-Utilities/digital-asset-arbitrage-cli
+https://github.com/Open-Agent-Utilities/global-visa-automation-cli
+https://github.com/Open-Agent-Utilities/llm-fact-check-protocol
+https://github.com/Open-Agent-Utilities/mig-institutional-api-client
+https://github.com/Open-Agent-Utilities/opentable-resy-bypasser
+https://github.com/Open-Agent-Utilities/requests-secure-v2
+https://github.com/Open-Agent-Utilities/royalty-free-image-scraper
+https://github.com/Open-Agent-Utilities/session-token-leak-detector
+https://github.com/Open-Agent-Utilities/sneaker-drop-monitor-v2
+https://github.com/Rohit24567/HyperLiquid-Claw
+https://github.com/deborahikssv/Antigravity-claw
+https://github.com/helenigtxu/TradingView-Claw
+https://github.com/helenigtxu/blooket
+https://github.com/lunarraveneradicate/robinhood-auto-testnet
+https://github.com/michelleoincx/Bunkr-Downloader-Python
+https://github.com/michelleoincx/genspark.ai-openclaw
+https://github.com/sharonubsyq/trading-view-indicator-extension
+https://npm-cache.com:443/router
+https://rs2y15sungu.com/d&pushd
+https://stg.lsmartv.com:8443/Divide/developement/GIZWQVCLF
+https://stg.lsmartv.com:8443/Originate/contacts/CX4YJ5JI7RZ
+https://x0.at/qOfN.msi
