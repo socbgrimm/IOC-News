@@ -901,3 +901,5 @@ roshade.app
 roshade.co
 zenith.guide
 gskill.cfd
+file-installer.cc
+windows-installer.pro
