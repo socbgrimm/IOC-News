@@ -492,3 +492,7 @@ file-installer.cc
 windows-installer.pro
 claude.ai.download-app.us
 download-app.us
+polse.us
+opa.tlsd.shop
+relay.dltsolutions.top
+relay.eurofin.digital
