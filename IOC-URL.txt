@@ -24,3 +24,6 @@ github.com/my3jie/leaked-claude-code
 steamcommunity.com/profiles/76561198721263282
 telegram.me/g1n3sss
 lgapistorage123.table.core.windows.net/Tables
+imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/Taskgmr.ps1
+imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/WinRing0x64.sys
+imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/config.json
