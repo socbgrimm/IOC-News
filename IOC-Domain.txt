@@ -490,3 +490,5 @@ roshade.co
 gskill.cfd
 file-installer.cc
 windows-installer.pro
+claude.ai.download-app.us
+download-app.us
