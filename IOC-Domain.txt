@@ -518,3 +518,4 @@ bg-ready.online
 bg-removerok.online
 bg-transparency.online
 chromsterabrowser.com
+wln.ink
