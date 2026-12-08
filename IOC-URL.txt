@@ -27,3 +27,6 @@ lgapistorage123.table.core.windows.net/Tables
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/Taskgmr.ps1
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/WinRing0x64.sys
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/config.json
+imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/edge.exe
+imagefiles-backup.oss-ap-southeast-7.aliyuncs.com/javas/Office/win/msedge.exe
+chat.ririmochii.workers.dev/core.js
