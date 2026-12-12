@@ -687,3 +687,5 @@ auctechnologies.com
 priv.manuelleake.com
 var.alieras.com
 ww1.erabend.com
+cloudy.pk
+chat.hcqhajfv.workers.dev
