@@ -685,3 +685,5 @@ msteamsapi.com
 6b04000.consent-verify.pages.dev
 auctechnologies.com
 priv.manuelleake.com
+var.alieras.com
+ww1.erabend.com
