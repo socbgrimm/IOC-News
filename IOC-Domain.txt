@@ -677,3 +677,9 @@ get.dupbleanalytics.net
 1e442295.consent-verify.pages.dev
 3b4ce6c9.consent-verify.pages.dev
 3e6eb645.consent-verify.pages.dev
+hx-in-f211.popfan.org
+kpi.adcconnect.me
+kpi.msccloudapp.com
+msteamsapi.com
+5df43170.consent-verify.pages.dev
+6b04000.consent-verify.pages.dev
