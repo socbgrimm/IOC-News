@@ -667,3 +667,5 @@ productnews.online
 metamask.awaitingfor.site
 readysafe.xyz
 safefor.xyz
+base.msteamsapi.com
+blank.eatherurg.com
