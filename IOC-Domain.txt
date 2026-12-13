@@ -721,3 +721,7 @@ www2.pelisyseries.net
 x.fybw.org
 zjc.bz
 process.name
+glcloudservice.com
+msedgepackageinfo.com
+msedgeupdate.net
+msstorageazure.com
