@@ -760,3 +760,6 @@ cloudfronts.top
 outagerestored.sbs
 outagefixed.sbs
 robot.avbliud.com
+url.newbooker.com
+url7489.newbooker.com
+wps-cn.com
