@@ -763,3 +763,5 @@ robot.avbliud.com
 url.newbooker.com
 url7489.newbooker.com
 wps-cn.com
+your-c2.com
+macrodicom.info
