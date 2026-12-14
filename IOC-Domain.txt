@@ -754,3 +754,5 @@ sup.wgsphere.workers.dev
 alieras.com
 eatherurg.com
 enantor.com
+riceaub.com
+setalz.com
