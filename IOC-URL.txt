@@ -45,3 +45,5 @@ www.dropbox.com/scl/fi/6gscgf35byvflw4y6x4i0/b1.zip?rlkey=bk2hvxvw53ggzhbjiftppe
 vps-zap812595-1.zap-srv.com:3000/sex.sh
 s3.wasabisys.com/kiessler/v4.msi
 0x0.st/8WBr.py
+transfer.sh/get/RzbMK13oyI/p.hta
+c3poolbat.oss-accelerate.aliyuncs.com/autoc3pool.bat
