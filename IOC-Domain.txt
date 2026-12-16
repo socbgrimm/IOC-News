@@ -816,3 +816,4 @@ supportmanager.vercel.app
 robloxmulti.pro
 api.rorun.org
 ai104xrppc.smartrelease.jp
+certa-pay.com
