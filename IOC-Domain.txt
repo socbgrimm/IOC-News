@@ -818,3 +818,6 @@ api.rorun.org
 ai104xrppc.smartrelease.jp
 certa-pay.com
 flagaml.com
+tokenaml.com
+zlatocard.com
+zlatopay.com
