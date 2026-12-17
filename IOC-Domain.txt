@@ -845,3 +845,5 @@ new.corelabs.vg
 rbxcode.info
 rbxdark.cc
 rbxdash.net
+rbxflux.icu
+rbxgame.biz
