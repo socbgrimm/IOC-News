@@ -854,3 +854,5 @@ rbxmultiple.pro
 snowgirl.zki.lol
 ingest.zki.lol
 externalfavicons.online
+rbxnova.com
+fetchcatimages.online
