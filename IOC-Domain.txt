@@ -857,3 +857,6 @@ externalfavicons.online
 rbxnova.com
 fetchcatimages.online
 rbxss.cc
+rbxtwice.xyz
+roblots.xyz
+roblox-kit.com
