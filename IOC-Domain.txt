@@ -902,3 +902,4 @@ downloadputty.io
 downloadputty.net
 hibit-uninstaller.com
 enter.open-fast-ports.com
+cpuz.online
