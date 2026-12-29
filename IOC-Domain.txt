@@ -913,3 +913,5 @@ pub-a8a710bcd7404550a1c98e9e9ee6c0c1.r2.dev
 collaboration-move-franklin-obligation.trycloudflare.com
 update.tap-vpns.top
 updateblocker.io
+updateblocker.org
+ventoy.io
