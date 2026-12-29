@@ -906,3 +906,6 @@ cpuz.online
 442.open-fast-ports.com
 crystal-diskinfo.net
 dl.ddu.software
+occt.dev
+open2.trusts-vpns.top
+pub-6a90252f6d70443d960d6ac029dbd446.r2.dev
