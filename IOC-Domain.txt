@@ -904,3 +904,5 @@ hibit-uninstaller.com
 enter.open-fast-ports.com
 cpuz.online
 442.open-fast-ports.com
+crystal-diskinfo.net
+dl.ddu.software
