@@ -915,3 +915,4 @@ update.tap-vpns.top
 updateblocker.io
 updateblocker.org
 ventoy.io
+enter.fast-ports.com
