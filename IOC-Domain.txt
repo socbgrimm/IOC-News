@@ -921,3 +921,6 @@ enter.fast-ports.com
 dl.services-manager.org
 forticlient.io
 open.open-port-online.xyz
+safe.trusts-vpns.top
+support.open-port-online.xyz
+support.open-port-vpn.top
