@@ -916,3 +916,5 @@ updateblocker.io
 updateblocker.org
 ventoy.io
 enter.fast-ports.com
+442.bot-ports.com
+442.fast-ports.com
