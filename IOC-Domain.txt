@@ -737,10 +737,6 @@ macrodicom.info
 microdlcom.info
 mlcrodicom.info
 mlcrodlcom.info
-rnsnno.2398-ns.pro
-rnsnno.pristineitems.pro
-rnsnno.szyby.pro
-rnsnno.vcsar.pro
 uztickets.com
 deck-luck.com
 manlivep.org
@@ -967,3 +963,6 @@ fxb.tw
 jrx.fr
 zjc.bz
 bashupload.com
+0.tcp.eu.ngrok.io
+assay.porchlightcommunity.org
+advanced.ip-scanner.co
