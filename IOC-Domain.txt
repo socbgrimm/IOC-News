@@ -65,9 +65,6 @@ advancedaiinfrastructures.com
 afzarkara.com
 bj2.xyz
 c.mid.al
-1jabber.com
-1vpns.com
-nologs.club
 alphastoned.pro
 cdn.wgroadcdn.workers.dev
 mainsts-01.cn.alphastoned.pro
@@ -695,8 +692,6 @@ visualstudiofactory.com
 zacharryblogs.com
 login.incipientcroop.com
 organitations.com
-rtb.mftadsrvr.com
-specialsseason.com
 sup.wgsphere.workers.dev
 cloudfronts.top
 outagerestored.sbs
