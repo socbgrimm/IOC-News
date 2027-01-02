@@ -72,9 +72,6 @@ alphastoned.pro
 cdn.wgroadcdn.workers.dev
 mainsts-01.cn.alphastoned.pro
 adobe.riceaub.com
-0.tcp.eu.ngrok.io
-advanced.ip-scanner.co
-assay.porchlightcommunity.org
 follow247.xyz
 opus-5-0.github.io
 51quickfox.cn
@@ -969,3 +966,4 @@ ejk.bz
 fxb.tw
 jrx.fr
 zjc.bz
+bashupload.com
