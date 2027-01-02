@@ -964,3 +964,7 @@ websitegate.net
 moments-notice.com
 newbooker.com
 planetmaison.com
+blog.wangmengfun.top
+dev.soft-png-cdn.com
+img.fusfun.top
+sogou-cdn.com
